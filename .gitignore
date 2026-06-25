@@ -1,0 +1,25 @@
+# Node
+node_modules/
+npm-debug.log
+
+# Environment
+.env
+.env.*
+backend/.env
+
+# Flutter
+.dart_tool/
+build/
+
+# VS Code
+.vscode/
+
+# Android
+android/.gradle/
+android/local.properties
+
+# iOS
+ios/Pods/
+
+# Logs
+*.log
